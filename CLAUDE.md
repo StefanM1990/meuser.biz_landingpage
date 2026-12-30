@@ -28,7 +28,7 @@ GitHub (`main`) ist der gemeinsame Stand.
 - Schriften, Bilder und Skripte lokal einbinden, nicht von Google, Unsplash oder CDNs laden (Datenschutz).
 - Links auf die Startseite zeigen auf `/`, nicht auf den Dateinamen.
 - Desktop, Mobil und „Bewegung reduzieren“ (`prefers-reduced-motion`) berücksichtigen. Die Startseite wechselt unter 1280 px auf das mobile Menü.
-- Auf der Website nicht erwähnen, wie die Seiten technisch erstellt werden (Werkzeuge). Texte sachlich und professionell halten.
+- meuser.biz bietet ausdrücklich **KI-Websites** an: KI spart Arbeitszeit und senkt den Preis, Konzept, Gestaltung und Prüfung bleiben persönlich. Texte sachlich halten, Mitbewerber nicht abwerten.
 - Stadtseiten: je Stadt eigene Texte statt nur ausgetauschter Namen (Google wertet Kopien ab). Der Standort ist Tönisvorst, keine Büros in anderen Städten behaupten.
 - Keine erfundenen Kundenstimmen oder Referenzen.
 - Fehlende Angaben nicht erfinden, sondern erfragen. Platzhalter sind mit `class="todo"` markiert.

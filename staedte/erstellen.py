@@ -19,9 +19,9 @@ BASIS = "https://meuser.biz/"
 STAEDTE = {
     "Krefeld": {
         "datei": "webdesign-krefeld.html",
-        "beschreibung": "Webdesign für Krefeld: individuelle Websites und Web-Apps vom Ansprechpartner aus der Nachbarstadt Tönisvorst. Fester Preis, kostenloses Erstgespräch.",
+        "beschreibung": "Webdesign für Krefeld: individuelle KI-Websites und Web-Apps vom Ansprechpartner aus der Nachbarstadt Tönisvorst. Fester Preis, kostenloses Erstgespräch.",
         "pill": "Ihre Webagentur aus der Nachbarstadt",
-        "hero": "Ob Handel in der Innenstadt, Praxis in Bockum oder Betrieb in Uerdingen: Wir gestalten individuelle Websites und Web-Apps für Krefelder Unternehmen. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
+        "hero": "Ob Handel in der Innenstadt, Praxis in Bockum oder Betrieb in Uerdingen: Wir gestalten individuelle KI-Websites und Web-Apps für Krefelder Unternehmen. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
         "vorteil": "In einer Großstadt wie Krefeld haben Ihre Kunden die Wahl. Umso wichtiger ist eine Website, die auf einen Blick zeigt, was Sie von anderen Anbietern unterscheidet, und den Weg zu Ihnen einfach macht.",
         "ort1": "Krefeld ist als Samt- und Seidenstadt bekannt und heute ein vielseitiger Wirtschaftsstandort mit Industrie, Handel, Handwerk und Dienstleistung. Entsprechend unterschiedlich sind die Anforderungen an eine Website, und genau darauf gehen wir ein.",
         "ort2": "Unser Standort Tönisvorst grenzt direkt an Krefeld. Sie haben also einen Ansprechpartner aus der Nachbarschaft und klären alles Wichtige unkompliziert per Telefon, Video oder E-Mail.",
@@ -32,9 +32,9 @@ STAEDTE = {
     },
     "Kempen": {
         "datei": "webdesign-kempen.html",
-        "beschreibung": "Webdesign für Kempen: individuelle Websites für Geschäfte, Gastronomie, Praxen und Handwerk. Webagentur aus dem benachbarten Tönisvorst. Jetzt beraten lassen.",
+        "beschreibung": "Webdesign für Kempen: individuelle KI-Websites für Geschäfte, Gastronomie, Praxen und Handwerk. Webagentur aus dem benachbarten Tönisvorst. Jetzt beraten lassen.",
         "pill": "Ihre Webagentur aus dem Kreis Viersen",
-        "hero": "Vom Geschäft in der Altstadt bis zum Handwerksbetrieb: Wir gestalten individuelle Websites und Web-Apps für Unternehmen und Vereine in Kempen. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
+        "hero": "Vom Geschäft in der Altstadt bis zum Handwerksbetrieb: Wir gestalten individuelle KI-Websites und Web-Apps für Unternehmen und Vereine in Kempen. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
         "vorteil": "Wer in Kempen einkaufen, essen gehen oder einen Termin buchen möchte, schaut vorher oft aufs Smartphone. Ihre Website sollte dann sofort zeigen, was Sie anbieten, wann Sie geöffnet haben und wie man Sie erreicht.",
         "ort1": "Kempen lebt von seiner historischen Altstadt mit inhabergeführten Geschäften, Cafés und Restaurants. Dieses Persönliche soll auch online spürbar sein: mit eigenen Bildern, klaren Texten und einem Design, das zu Ihrem Haus passt.",
         "ort2": "Tönisvorst und Kempen sind Nachbarstädte im Kreis Viersen. Wir kennen die Region und sind für Sie auf kurzem Weg erreichbar, ob per Telefon, Video oder E-Mail.",
@@ -45,9 +45,9 @@ STAEDTE = {
     },
     "Willich": {
         "datei": "webdesign-willich.html",
-        "beschreibung": "Webdesign für Willich, Anrath, Schiefbahn und Neersen: individuelle Websites und Web-Apps für Mittelstand und Handwerk. Kostenloses Erstgespräch.",
+        "beschreibung": "Webdesign für Willich, Anrath, Schiefbahn und Neersen: individuelle KI-Websites und Web-Apps für Mittelstand und Handwerk. Kostenloses Erstgespräch.",
         "pill": "Für Willich, Anrath, Schiefbahn und Neersen",
-        "hero": "Wir gestalten individuelle Websites und Web-Apps für Mittelstand, Handwerk, Praxen und Vereine in allen vier Willicher Stadtteilen. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
+        "hero": "Wir gestalten individuelle KI-Websites und Web-Apps für Mittelstand, Handwerk, Praxen und Vereine in allen vier Willicher Stadtteilen. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
         "vorteil": "Geschäftskunden und Bewerber informieren sich online, bevor sie Kontakt aufnehmen. Ihre Website sollte Leistungen, Ansprechpartner und offene Stellen so zeigen, dass aus Interesse ein Gespräch wird.",
         "ort1": "Mit seinen großen Gewerbegebieten ist Willich Standort vieler mittelständischer Unternehmen, dazu kommen Handwerk und Handel in den Ortskernen. Wir gestalten Websites für beide Seiten: den Firmenauftritt mit vielen Leistungen ebenso wie die übersichtliche Seite für den Betrieb vor Ort.",
         "ort2": "Willich und Tönisvorst grenzen aneinander und gehören beide zum Kreis Viersen. Ihr Ansprechpartner sitzt also ganz in der Nähe und ist per Telefon, Video und E-Mail direkt für Sie da.",
@@ -58,9 +58,9 @@ STAEDTE = {
     },
     "Viersen": {
         "datei": "webdesign-viersen.html",
-        "beschreibung": "Webdesign für Viersen, Dülken, Süchteln und Boisheim: individuelle Websites und Web-Apps aus der Nachbarstadt Tönisvorst. Kostenloses Erstgespräch.",
+        "beschreibung": "Webdesign für Viersen, Dülken, Süchteln und Boisheim: individuelle KI-Websites und Web-Apps aus der Nachbarstadt Tönisvorst. Kostenloses Erstgespräch.",
         "pill": "Für Viersen, Dülken, Süchteln und Boisheim",
-        "hero": "Wir gestalten individuelle Websites und Web-Apps für Unternehmen, Praxen, Handwerksbetriebe und Vereine in Viersen und seinen Stadtteilen. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
+        "hero": "Wir gestalten individuelle KI-Websites und Web-Apps für Unternehmen, Praxen, Handwerksbetriebe und Vereine in Viersen und seinen Stadtteilen. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
         "vorteil": "Viele Betriebe in Viersen leben von Empfehlungen. Wer empfohlen wird, wird anschließend gesucht: Eine überzeugende Website bestätigt den guten Eindruck und macht die Kontaktaufnahme leicht.",
         "ort1": "Viersen ist Kreisstadt und besteht aus Stadtteilen mit eigenem Charakter, von der Innenstadt über Dülken und Süchteln bis Boisheim. Wir achten darauf, dass Ihre Website klar zeigt, wo Sie zu finden sind und für welches Gebiet Sie arbeiten.",
         "ort2": "Tönisvorst liegt im Kreis Viersen und grenzt direkt an Ihre Stadt. Sie bekommen einen festen Ansprechpartner aus der Region, den Sie per Telefon, Video und E-Mail direkt erreichen.",
@@ -71,9 +71,9 @@ STAEDTE = {
     },
     "Meerbusch": {
         "datei": "webdesign-meerbusch.html",
-        "beschreibung": "Webdesign für Meerbusch, Büderich, Osterath und Lank-Latum: hochwertige, individuelle Websites für Kanzleien, Praxen und Dienstleister.",
+        "beschreibung": "Webdesign für Meerbusch, Büderich, Osterath und Lank-Latum: hochwertige, individuelle KI-Websites für Kanzleien, Praxen und Dienstleister.",
         "pill": "Für Büderich, Osterath und Lank-Latum",
-        "hero": "Wir gestalten hochwertige, individuelle Websites für Kanzleien, Praxen, Dienstleister und Geschäfte in Meerbusch. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
+        "hero": "Wir gestalten hochwertige, individuelle KI-Websites für Kanzleien, Praxen, Dienstleister und Geschäfte in Meerbusch. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
         "vorteil": "Wer Beratung, Behandlung oder eine hochwertige Dienstleistung sucht, achtet auf Details. Ein ruhiges Design, gute Bilder und verständliche Texte schaffen Vertrauen, noch bevor Sie das erste Mal miteinander sprechen.",
         "ort1": "Meerbusch liegt am Rhein zwischen Krefeld und Düsseldorf. Ihre Kunden vergleichen deshalb nicht nur vor Ort, sondern auch mit Anbietern in beiden Großstädten. Eine Website mit klarem Profil hilft Ihnen, in diesem Umfeld zu überzeugen.",
         "ort2": "Von unserem Standort Tönisvorst, auf der anderen Seite von Krefeld, betreuen wir Sie persönlich und ohne lange Abstimmungswege: per Telefon, Video und E-Mail, immer mit demselben Ansprechpartner.",
@@ -84,9 +84,9 @@ STAEDTE = {
     },
     "Mönchengladbach": {
         "datei": "webdesign-moenchengladbach.html",
-        "beschreibung": "Webdesign für Mönchengladbach und Rheydt: individuelle Websites und Web-Apps für Unternehmen, Handwerk und Start-ups. Kostenloses Erstgespräch.",
+        "beschreibung": "Webdesign für Mönchengladbach und Rheydt: individuelle KI-Websites und Web-Apps für Unternehmen, Handwerk und Start-ups. Kostenloses Erstgespräch.",
         "pill": "Für Gladbach, Rheydt und Umgebung",
-        "hero": "Wir gestalten individuelle Websites und entwickeln Web-Apps für Unternehmen, Handwerksbetriebe und Gründer in Mönchengladbach. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
+        "hero": "Wir gestalten individuelle KI-Websites und entwickeln Web-Apps für Unternehmen, Handwerksbetriebe und Gründer in Mönchengladbach. Persönlich betreut, vom ersten Gespräch bis zum Livegang.",
         "vorteil": "Mönchengladbach ist die größte Stadt am linken Niederrhein, und in fast jeder Branche gibt es mehrere Anbieter. Eine klare, schnelle Website hilft Interessenten, sich für Sie zu entscheiden.",
         "ort1": "Die Textilindustrie hat Mönchengladbach geprägt, heute kommen Logistik, Handel, Dienstleistung und junge Unternehmen dazu. Für etablierte Betriebe modernisieren wir bestehende Auftritte, für Gründer entwickeln wir einen Start, der später mitwachsen kann.",
         "ort2": "Von Tönisvorst aus betreuen wir Kunden am gesamten Niederrhein. Sie haben einen festen Ansprechpartner und erreichen ihn direkt per Telefon, Video oder E-Mail.",
@@ -97,9 +97,9 @@ STAEDTE = {
     },
     "Düsseldorf": {
         "datei": "webdesign-duesseldorf.html",
-        "beschreibung": "Webdesign für Düsseldorf: individuelle Websites und Web-Apps vom kleinen, spezialisierten Team am Niederrhein. Fester Ansprechpartner, fester Preis.",
+        "beschreibung": "Webdesign für Düsseldorf: individuelle KI-Websites und Web-Apps vom kleinen, spezialisierten Team am Niederrhein. Fester Ansprechpartner, fester Preis.",
         "pill": "Persönlich betreut vom Niederrhein aus",
-        "hero": "Wir gestalten individuelle Websites und Web-Apps für Unternehmen, Kanzleien, Praxen und Dienstleister in Düsseldorf. Als kleines Team mit festem Ansprechpartner, vom ersten Gespräch bis zum Livegang.",
+        "hero": "Wir gestalten individuelle KI-Websites und Web-Apps für Unternehmen, Kanzleien, Praxen und Dienstleister in Düsseldorf. Als kleines Team mit festem Ansprechpartner, vom ersten Gespräch bis zum Livegang.",
         "vorteil": "In der Landeshauptstadt ist der Wettbewerb groß und der erste Eindruck schnell gemacht. Ihre Website muss in wenigen Sekunden zeigen, für wen Sie arbeiten, was Sie leisten und warum man Ihnen vertrauen kann.",
         "ort1": "Düsseldorf steht für Handel, Messe, Mode und Beratung und hat eine entsprechend große Agenturlandschaft. Wir sind bewusst klein: Sie sprechen von Anfang bis Ende mit derselben Person und erhalten ein klar umrissenes Angebot zum festen Preis.",
         "ort2": "Unser Standort ist Tönisvorst am Niederrhein. Für Kunden aus Düsseldorf arbeiten wir per Telefon, Video und E-Mail, mit kurzen Abstimmungen und einer Vorschau, die Sie jederzeit online ansehen können.",
@@ -139,7 +139,7 @@ def links(aktiv, rahmen):
 def stadtseite(vorlage, name, d):
     s = vorlage
     adresse = BASIS + d["datei"]
-    titel = f"Webdesign {name} – Websites &amp; Web-Apps | meuser.biz"
+    titel = f"Webdesign {name} – KI-Websites &amp; Web-Apps | meuser.biz"
     text = html.escape(d["beschreibung"])
     s = ersetze(s, r"(<title>).*?(</title>)", titel)
     s = ersetze(s, r'(<meta property="og:title" content=").*?(">)', titel)
@@ -161,7 +161,7 @@ def stadtseite(vorlage, name, d):
     s = setze(s, "ort_h2", f"Webdesign für {name}")
     s = setze(s, "cta", f"Wir beraten Unternehmen aus {name} persönlich, kostenlos und unverbindlich.")
     s = setze(s, "kontakt", f"Erzählen Sie uns kurz von Ihrem Vorhaben in {name}")
-    s = setze(s, "foot", f"Webdesign und Web-Apps für {name}. Unser Standort ist Tönisvorst bei Krefeld.")
+    s = setze(s, "foot", f"KI-Websites und Web-Apps für {name}. Unser Standort ist Tönisvorst bei Krefeld.")
     s = setze(s, "faq", "".join(f'          <details class="faq-item">\n            <summary>{f}{ICON}</summary>\n            <p>{a}</p>\n          </details>\n' for f, a in d["faq"]))
     # Stadt auf der Karte hervorheben
     s, n = re.subn(rf'(<text x="[^>]*)>{name}</text>', rf'\1 fill="#fff" font-weight="800" text-decoration="underline">{name}</text>', s)
