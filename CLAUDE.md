@@ -42,5 +42,6 @@ GitHub (`main`) ist der gemeinsame Stand.
 ## Offene Punkte (Stand 30.12.2026)
 
 - Pflichtangaben in `impressum.html` und `datenschutz.html` ergänzen (Platzhalter sind live).
+- Startseite: „Musterstraße 1“ und Telefonnummer „+49 160 123 4567“ sehen nach Beispieldaten aus und sind live. Echte Angaben erfragen, danach auch im JSON-LD (`ProfessionalService` im `<head>`) ergänzen.
 - Paketpreise und MwSt.-Hinweis auf der Startseite ergänzen (Platzhalter sind live).
 - Kontaktformular: `CONTACT_ENDPOINT` ist leer, das Formular öffnet nur das E-Mail-Programm. Dafür den Postal-Proxy einrichten.
