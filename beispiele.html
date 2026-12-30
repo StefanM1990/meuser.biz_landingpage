@@ -5,128 +5,88 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Website-Beispiele – Webdesign aus Tönisvorst bei Krefeld | meuser.biz</title>
 <meta name="description" content="10 Beispiel-Homepages, wie meuser.biz aus Tönisvorst bei Krefeld sie für Unternehmen, Praxen, Vereine und Startups umsetzt.">
-<link rel="stylesheet" href="beispiele/assets/fonts/gf-bce2b75fc267.css">
+<link rel="stylesheet" href="assets/barlow.css">
 <style>
-  :root {
-    --ink: #0F172A; --ink-2: #1e293b; --muted: #64748B; --body: #475569;
-    --line: #E2E8F0; --soft: #F8FAFC; --blue: #007BFF; --blue-light: #5FA8FF;
+  :root { --blue:#0A4FC4; --blue-dark:#083C97; --ink:#0C1A33; --text:#33415C; --tint:#E2ECFB; --line:#C3D0E4; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; scroll-padding-top:200px; }
+  body { margin:0; font-family:'Barlow',Arial,sans-serif; font-size:18px; line-height:1.55; color:var(--text); background:#fff; }
+  a { color:inherit; text-decoration:none; }
+  h1, h2, h3 { color:var(--ink); font-weight:600; margin:0; text-wrap:balance; }
+  p { margin:0; max-width:62ch; }
+  :focus-visible { outline:3px solid var(--blue); outline-offset:3px; }
+
+  header { position:sticky; top:0; z-index:50; background:#fff; border-bottom:1px solid var(--line); }
+  .bar { width:90%; max-width:1320px; margin:0 auto; padding:14px 0; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+  .bar img { height:52px; width:auto; display:block; }
+  .bar nav { display:flex; gap:26px; align-items:center; }
+  .btn { display:inline-flex; align-items:center; gap:8px; font-size:17px; font-weight:600; line-height:1.2; white-space:nowrap; }
+  .btn-ghost { color:var(--ink); }
+  .btn-ghost:hover { color:var(--blue); }
+  .btn-blue { color:#fff; background:var(--blue); padding:13px 22px; border-radius:4px; }
+  .btn-blue:hover { background:var(--blue-dark); }
+
+  .hero { background:var(--blue); color:#fff; padding:clamp(56px,7vw,104px) 5% clamp(52px,6vw,88px); }
+  .hero-inner { max-width:1320px; margin:0 auto; }
+  .hero h1 { color:#fff; font-size:clamp(42px,6.2vw,88px); line-height:1; letter-spacing:-.022em; max-width:13em; margin-bottom:26px; }
+  .hero p { font-size:clamp(18px,1.5vw,21px); line-height:1.5; }
+
+  .cats { position:sticky; top:81px; z-index:40; background:#fff; border-bottom:1px solid var(--line); }
+  .cats-in { width:90%; max-width:1320px; margin:0 auto; padding:14px 0; display:flex; flex-wrap:wrap; gap:4px 24px; }
+  .cats-in::-webkit-scrollbar { display:none; }
+  .cats a { flex-shrink:0; color:var(--ink); font-size:16px; font-weight:500; padding:3px 0; border-bottom:2px solid transparent; }
+  .cats a:hover, .cats a.primary { border-color:var(--blue); }
+  .cats a small { font-size:15px; font-weight:400; color:var(--text); }
+
+  .sec-head { width:90%; max-width:1320px; margin:0 auto; padding-top:clamp(64px,8vw,112px); }
+  .sec-head h2, .cta h2 { font-size:clamp(34px,4.2vw,58px); line-height:1.06; letter-spacing:-.015em; margin-bottom:18px; }
+  .filters { width:90%; max-width:1320px; margin:0 auto; padding-top:32px; display:flex; flex-wrap:wrap; gap:8px 26px; }
+  .chip { border:0; border-bottom:2px solid transparent; background:none; color:var(--ink); font:500 18px 'Barlow',Arial,sans-serif; padding:5px 0; cursor:pointer; }
+  .chip:hover { border-color:var(--line); }
+  .chip[aria-pressed="true"] { color:var(--blue); border-color:var(--blue); }
+
+  .grid { width:90%; max-width:1320px; margin:0 auto; padding:40px 0 clamp(72px,9vw,128px); display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(44px,5vw,72px) clamp(20px,3vw,44px); }
+  .card { display:block; }
+  .card[hidden] { display:none; }
+  .shot { position:relative; aspect-ratio:16/10; overflow:hidden; background:var(--tint); outline:1px solid var(--line); }
+  .shot .frame { position:absolute; top:0; left:0; width:1440px; height:900px; border:0; transform-origin:0 0; pointer-events:none; background:#fff; }
+  .meta { padding-top:20px; }
+  .meta h2 { font-size:28px; line-height:1.2; margin-bottom:6px; }
+  .card:hover h2, .bcard:hover h3 { color:var(--blue); text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:5px; }
+
+  .blocks { background:var(--tint); }
+  .bgrid { width:90%; max-width:1320px; margin:0 auto; padding:48px 0 clamp(72px,9vw,128px); display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(36px,4vw,56px) clamp(20px,3vw,44px); }
+  .bart { display:block; aspect-ratio:16/9; background:#fff; }
+  .bart svg { width:100%; height:100%; display:block; }
+  .bcard:hover .bart .acc { fill:var(--blue); }
+  .bmeta { padding-top:16px; }
+  .bmeta h3 { font-size:23px; line-height:1.25; margin-bottom:4px; }
+  .bmeta .count { display:block; margin-top:6px; color:var(--ink); font-weight:500; }
+
+  .cta { background:var(--blue); color:#fff; padding:clamp(72px,9vw,128px) 0; }
+  .cta-in { width:90%; max-width:1320px; margin:0 auto; }
+  .cta h2 { color:#fff; }
+  .cta .btn { margin-top:30px; background:#fff; color:var(--blue); padding:16px 26px; }
+  .cta .btn:hover { background:var(--ink); color:#fff; }
+  .hero :focus-visible, .cta :focus-visible, footer :focus-visible { outline-color:#fff; }
+  footer { background:var(--ink); color:#C9D5EA; font-size:16px; padding:36px 5%; }
+  footer > div { max-width:1320px; margin:0 auto; display:flex; flex-wrap:wrap; gap:8px 28px; }
+  footer a { color:#fff; }
+  footer a:hover { text-decoration:underline; }
+
+  @media (max-width:1080px) { .bgrid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (max-width:900px) {
+    html { scroll-padding-top:150px; }
+    .cats-in { width:auto; padding:12px 5%; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; }
   }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: 'Inter', sans-serif; color: var(--ink); background: #fff; -webkit-font-smoothing: antialiased; }
-  a { color: inherit; text-decoration: none; }
-  a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 8px; }
-
-  /* Header */
-  header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.85); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
-  .bar { max-width: 1400px; margin: 0 auto; padding: 14px 5%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-  .bar img { height: 52px; width: auto; display: block; }
-  .bar nav { display: flex; gap: 10px; align-items: center; }
-  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 999px; font-size: 14px; font-weight: 600; transition: 0.25s; white-space: nowrap; }
-  .btn-ghost { color: var(--ink); background: rgba(15,23,42,0.05); }
-  .btn-ghost:hover { background: rgba(15,23,42,0.1); }
-  .btn-blue { color: #fff; background: linear-gradient(135deg, #007BFF, #0062cc); box-shadow: 0 6px 16px -4px rgba(0,123,255,0.6); }
-  .btn-blue:hover { transform: translateY(-2px); }
-
-  /* Hero */
-  .hero { position: relative; overflow: hidden; background: linear-gradient(120deg, #0F172A, #132238, #0F172A); color: #fff; padding: 96px 5% 88px; }
-  .hero::after { content: ""; position: absolute; top: -160px; right: -120px; width: 480px; height: 480px; border-radius: 50%; background: radial-gradient(circle, rgba(0,123,255,0.35), transparent 70%); pointer-events: none; }
-  .hero-inner { max-width: 1400px; margin: 0 auto; position: relative; z-index: 1; }
-  .eyebrow { color: var(--blue-light); font-weight: 700; font-size: 13px; letter-spacing: 2px; margin-bottom: 16px; }
-  .hero h1 { font-size: clamp(34px, 6vw, 60px); line-height: 1.08; font-weight: 800; letter-spacing: -1.2px; margin: 0 0 20px; max-width: 820px; }
-  .hero h1 span { color: var(--blue-light); }
-  .hero p { font-size: clamp(16px, 2vw, 19px); line-height: 1.6; color: #CBD5E1; max-width: 640px; margin: 0; }
-
-  /* Filter */
-  .filters { max-width: 1400px; margin: 0 auto; padding: 40px 5% 0; display: flex; flex-wrap: wrap; gap: 8px; }
-  .chip { border: 1px solid var(--line); background: #fff; color: var(--body); font: 600 14px 'Inter', sans-serif; padding: 9px 16px; border-radius: 999px; cursor: pointer; transition: 0.2s; }
-  .chip:hover { border-color: var(--ink); color: var(--ink); }
-  .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
-
-  /* Grid */
-  .grid { max-width: 1400px; margin: 0 auto; padding: 28px 5% 100px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
-  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
-  .card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: #fff; transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; }
-  .card:hover { transform: translateY(-6px); box-shadow: 0 24px 48px -18px rgba(15,23,42,0.25); border-color: var(--blue); }
-  .card[hidden] { display: none; }
-  .shot { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--soft); border-bottom: 1px solid var(--line); }
-  .shot .chrome { position: absolute; top: 0; left: 0; right: 0; height: 28px; background: #F1F5F9; border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 6px; padding: 0 12px; z-index: 2; }
-  .shot .chrome i { width: 9px; height: 9px; border-radius: 50%; background: #CBD5E1; display: block; }
-  .shot .frame { position: absolute; top: 28px; left: 0; width: 1440px; height: 900px; border: 0; transform-origin: 0 0; pointer-events: none; background: #fff; }
-  .shot .open { position: absolute; inset: 28px 0 0; z-index: 3; display: flex; align-items: center; justify-content: center; background: rgba(15,23,42,0); transition: background 0.3s; }
-  .shot .open span { opacity: 0; transform: translateY(8px); transition: 0.3s; background: #fff; color: var(--ink); font-weight: 700; font-size: 14px; padding: 12px 22px; border-radius: 999px; box-shadow: 0 10px 30px -8px rgba(0,0,0,0.4); }
-  .card:hover .shot .open { background: rgba(15,23,42,0.35); }
-  .card:hover .shot .open span { opacity: 1; transform: none; }
-  .meta { padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
-  .tag { align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--blue); }
-  .meta h2 { font-size: 22px; font-weight: 800; letter-spacing: -0.3px; margin: 0; }
-  .meta p { font-size: 15px; line-height: 1.6; color: var(--body); margin: 0; }
-  .features { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
-  .features li { list-style: none; font-size: 12.5px; font-weight: 600; color: var(--body); background: var(--soft); border: 1px solid var(--line); padding: 5px 10px; border-radius: 999px; }
-  .features { padding: 0; margin-bottom: 0; }
-  .meta .go { margin-top: auto; padding-top: 14px; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14.5px; color: var(--ink); }
-  .meta .go svg { transition: transform 0.25s; }
-  .card:hover .meta .go { color: var(--blue); }
-  .card:hover .meta .go svg { transform: translateX(4px); }
-
-  /* Kategorien-Leiste */
-  html { scroll-behavior: smooth; scroll-padding-top: 200px; }
-  @media (max-width: 900px) { html { scroll-padding-top: 150px; } }
-  .cats { position: sticky; top: 81px; z-index: 40; background: rgba(255,255,255,0.92); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
-  .cats-in { max-width: 1400px; margin: 0 auto; padding: 12px 5%; display: flex; flex-wrap: wrap; gap: 6px; }
-  @media (max-width: 900px) {
-    .cats-in { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 12px 16px;
-      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22px, #000 calc(100% - 22px), transparent 100%);
-              mask-image: linear-gradient(90deg, transparent 0, #000 22px, #000 calc(100% - 22px), transparent 100%); }
+  @media (max-width:760px) { .grid { grid-template-columns:minmax(0,1fr); } }
+  @media (max-width:560px) {
+    body { font-size:17px; }
+    .bgrid { grid-template-columns:minmax(0,1fr); }
+    .bar img { height:40px; } .bar .btn-ghost .long { display:none; }
+    .cats { top:69px; }
   }
-  .cats-in::-webkit-scrollbar { display: none; }
-  .cats a { flex-shrink: 0; display: inline-flex; align-items: center; gap: 7px; font-size: 13.5px; font-weight: 600; color: var(--body); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; transition: 0.2s; }
-  .cats a:hover { border-color: var(--ink); color: var(--ink); }
-  .cats a.primary { background: var(--ink); border-color: var(--ink); color: #fff; }
-  .cats a small { font-size: 11.5px; font-weight: 700; color: var(--muted); }
-  .cats a.primary small { color: var(--blue-light); }
-  @media (max-width: 560px) { .cats { top: 69px; } }
-
-  /* Abschnitts-Köpfe */
-  .sec-head { max-width: 1400px; margin: 0 auto; padding: 72px 5% 0; }
-  .sec-eyebrow { color: var(--blue); font-weight: 700; font-size: 13px; letter-spacing: 2px; margin-bottom: 12px; }
-  .sec-head h2 { font-size: clamp(28px, 4vw, 38px); font-weight: 800; letter-spacing: -0.5px; margin: 0 0 12px; }
-  .sec-head p { font-size: 16px; line-height: 1.6; color: var(--muted); max-width: 640px; margin: 0; }
-  .filters { padding-top: 28px; }
-
-  /* Bausteine */
-  .blocks { background: var(--soft); border-top: 1px solid var(--line); }
-  .bgrid { max-width: 1400px; margin: 0 auto; padding: 36px 5% 100px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-  @media (max-width: 1080px) { .bgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 640px) { .bgrid { grid-template-columns: 1fr; } }
-  .bcard { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; }
-  .bcard:hover { transform: translateY(-5px); box-shadow: 0 20px 40px -18px rgba(15,23,42,0.25); border-color: var(--blue); }
-  .bart { aspect-ratio: 16 / 9; background: linear-gradient(160deg, #F1F5F9, #E2E8F0); border-bottom: 1px solid var(--line); display: block; }
-  .bart svg { width: 100%; height: 100%; display: block; }
-  .bart .acc { transition: fill 0.3s; }
-  .bcard:hover .bart .acc { fill: #007BFF; }
-  .bmeta { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-  .bmeta .count { font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--blue); }
-  .bmeta h3 { font-size: 19px; font-weight: 800; letter-spacing: -0.2px; margin: 0; }
-  .bmeta p { font-size: 14.5px; line-height: 1.55; color: var(--body); margin: 0; }
-  .bmeta .go { margin-top: auto; padding-top: 10px; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; }
-  .bcard:hover .bmeta .go { color: var(--blue); }
-  .bmeta .go svg { transition: transform 0.25s; }
-  .bcard:hover .bmeta .go svg { transform: translateX(4px); }
-
-  /* CTA */
-  .cta { background: var(--soft); border-top: 1px solid var(--line); padding: 88px 5%; text-align: center; }
-  .cta h2 { font-size: clamp(28px, 4vw, 38px); font-weight: 800; letter-spacing: -0.5px; margin: 0 0 14px; }
-  .cta p { font-size: 16px; color: var(--muted); max-width: 560px; margin: 0 auto 30px; line-height: 1.6; }
-  .cta .btn { padding: 14px 28px; font-size: 15px; border-radius: 8px; }
-  footer { background: var(--ink); color: #94A3B8; font-size: 14px; padding: 32px 5%; text-align: center; }
-  footer a { color: #fff; }
-
-  @media (max-width: 560px) {
-    .bar img { height: 40px; }
-    .bar .btn-ghost .long { display: none; }
-    .hero { padding: 64px 5% 60px; }
-  }
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 </style>
 </head>
 <body>
@@ -143,8 +103,7 @@
 
 <section class="hero">
   <div class="hero-inner">
-    <div class="eyebrow">BEISPIELE</div>
-    <h1>So könnte <span>Ihre neue Website</span> aussehen.</h1>
+    <h1>So könnte Ihre neue Website aussehen.</h1>
     <p>Komplette Beispiel-Homepages aus ganz unterschiedlichen Branchen – und über 100 einzelne Bausteine wie Menüs, Header oder Footer, aus denen wir Ihre Seite individuell zusammenstellen. Mit KI setzen wir sie schnell und günstig um.</p>
   </div>
 </section>
@@ -154,7 +113,6 @@
 </nav>
 
 <div class="sec-head" id="websites">
-  <div class="sec-eyebrow">KOMPLETTE WEBSITES</div>
   <h2>Zehn Branchen, zehn Handschriften.</h2>
   <p>Jede Seite ist eine vollständige Homepage eines fiktiven Unternehmens. Klicken Sie auf eine Vorschau, um sie live zu erleben.</p>
 </div>
@@ -172,59 +130,52 @@
 
 <section class="blocks" id="bausteine">
   <div class="sec-head">
-    <div class="sec-eyebrow">BAUSTEINE</div>
     <h2>Jedes Detail, viele Möglichkeiten.</h2>
     <p>Wie könnte Ihr Menü aussehen, Ihr Footer, Ihre Preistabelle? Hier finden Sie je Kategorie zahlreiche Varianten – jede live in Desktop-, Tablet- und Handy-Ansicht.</p>
   </div>
   <div class="bgrid" id="bgrid"></div>
 </section>
 
-<section class="cta">
+<section class="cta"><div class="cta-in">
   <h2>Ihre Website als Nächstes?</h2>
   <p>Jedes Beispiel ist ein Ausgangspunkt. KI beschleunigt den Aufbau und spart Ihnen Geld, wir gestalten Ihren Auftritt individuell für Ihre Marke, Ihre Kunden und Ihre Ziele.</p>
   <a class="btn btn-blue" href="/#kontakt">Projekt besprechen</a>
-</section>
+</div></section>
 
-<footer>
-  Alle gezeigten Unternehmen sind fiktiv. Design &amp; Umsetzung: <a href="/">meuser.biz</a> · © 2026 · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
-</footer>
+<footer><div>
+  <span>Alle gezeigten Unternehmen sind fiktiv.</span> <span>© 2026 <a href="/">meuser.biz</a></span> <a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a>
+</div></footer>
 
 <script>
   const examples = [
-    { slug: 'restaurant',  cat: 'gastro',   tag: 'Restaurant',        name: 'Brasserie Lumen',            text: 'Gehobene, saisonale Küche – elegant und ruhig inszeniert, mit Speisekarte, Degustationsmenü und Tischreservierung.', features: ['Online-Reservierung', 'Speisekarte', 'Galerie'] },
-    { slug: 'baeckerei',   cat: 'gastro',   tag: 'Bäckerei & Café',   name: 'Kornblume Backstube',        text: 'Herzlich und handwerklich: Sortiment mit Preisen, Wochenangebot, Café-Frühstück und Torten-Vorbestellung.', features: ['Produktkatalog', 'Filialen & Zeiten', 'Vorbestellung'] },
-    { slug: 'schreinerei', cat: 'handwerk', tag: 'Handwerk',          name: 'Holzwerk Brandt',            text: 'Meister-Schreinerei für Möbel nach Maß – mit Projektgalerie, Holzarten, Ablauf und Anfrageformular.', features: ['Projektgalerie', 'Ablauf', 'Anfrage'] },
-    { slug: 'immobilien',  cat: 'handwerk', tag: 'Immobilien',        name: 'Nordlicht Immobilien',       text: 'Maklerbüro mit Objektsuche, filterbaren Angeboten und kostenloser Immobilienbewertung als Mehrschritt-Formular.', features: ['Objektfilter', 'Bewertungs-Funnel', 'Team'] },
-    { slug: 'zahnarzt',    cat: 'praxis',   tag: 'Arztpraxis',        name: 'Zahnärzte am Rosengarten',   text: 'Moderne Gemeinschaftspraxis: vertrauensvoll und klar, mit Behandlungen, Team, Öffnungszeiten und Online-Terminanfrage.', features: ['Terminanfrage', 'FAQ', 'Öffnungszeiten'] },
-    { slug: 'kanzlei',     cat: 'praxis',   tag: 'Kanzlei',           name: 'Velden & Roth Rechtsanwälte', text: 'Seriöser, klassischer Auftritt für eine Wirtschafts- und Familienrechtskanzlei mit Rechtsgebieten und Anwaltsprofilen.', features: ['Rechtsgebiete', 'Profile', 'Rückrufservice'] },
-    { slug: 'saas',        cat: 'kreativ',  tag: 'Software / Startup', name: 'Flowgrid',                  text: 'B2B-Software für Schichtplanung – mit gezeichnetem Produkt-Dashboard, Features, Preisplänen und Demo-Anfrage.', features: ['Produkt-Mockup', 'Preis-Umschalter', 'FAQ'] },
-    { slug: 'fotografie',  cat: 'kreativ',  tag: 'Fotografie',        name: 'Studio Mara Lenz',           text: 'Editoriales Portfolio in Schwarz-Weiß: filterbare Galerie mit Lightbox, Pakete, Ablauf und Anfrage.', features: ['Portfolio-Filter', 'Lightbox', 'Pakete'] },
-    { slug: 'fitness',     cat: 'sport',    tag: 'Fitnessstudio',     name: 'PULSE Athletics',            text: 'Energiegeladenes Studio-Design mit interaktivem Kursplan, Coaches, Mitgliedschaften und Probetraining.', features: ['Kursplan', 'Tarife', 'Probetraining'] },
-    { slug: 'sportverein', cat: 'sport',    tag: 'Sportverein',       name: 'SV Grünfeld 1921 e. V.',     text: 'Moderner Mehrspartenverein: News, Abteilungen mit Trainingszeiten, Termine, Beiträge und Sponsoren.', features: ['News', 'Trainingszeiten', 'Mitglied werden'] },
+    { slug: 'restaurant',  cat: 'gastro',   name: 'Brasserie Lumen',            text: 'Gehobene, saisonale Küche – elegant und ruhig inszeniert, mit Speisekarte, Degustationsmenü und Tischreservierung.' },
+    { slug: 'baeckerei',   cat: 'gastro',   name: 'Kornblume Backstube',        text: 'Herzlich und handwerklich: Sortiment mit Preisen, Wochenangebot, Café-Frühstück und Torten-Vorbestellung.' },
+    { slug: 'schreinerei', cat: 'handwerk', name: 'Holzwerk Brandt',            text: 'Meister-Schreinerei für Möbel nach Maß – mit Projektgalerie, Holzarten, Ablauf und Anfrageformular.' },
+    { slug: 'immobilien',  cat: 'handwerk', name: 'Nordlicht Immobilien',       text: 'Maklerbüro mit Objektsuche, filterbaren Angeboten und kostenloser Immobilienbewertung als Mehrschritt-Formular.' },
+    { slug: 'zahnarzt',    cat: 'praxis',   name: 'Zahnärzte am Rosengarten',   text: 'Moderne Gemeinschaftspraxis: vertrauensvoll und klar, mit Behandlungen, Team, Öffnungszeiten und Online-Terminanfrage.' },
+    { slug: 'kanzlei',     cat: 'praxis',   name: 'Velden & Roth Rechtsanwälte', text: 'Seriöser, klassischer Auftritt für eine Wirtschafts- und Familienrechtskanzlei mit Rechtsgebieten und Anwaltsprofilen.' },
+    { slug: 'saas',        cat: 'kreativ',  name: 'Flowgrid',                  text: 'B2B-Software für Schichtplanung – mit gezeichnetem Produkt-Dashboard, Features, Preisplänen und Demo-Anfrage.' },
+    { slug: 'fotografie',  cat: 'kreativ',  name: 'Studio Mara Lenz',           text: 'Editoriales Portfolio in Schwarz-Weiß: filterbare Galerie mit Lightbox, Pakete, Ablauf und Anfrage.' },
+    { slug: 'fitness',     cat: 'sport',    name: 'PULSE Athletics',            text: 'Energiegeladenes Studio-Design mit interaktivem Kursplan, Coaches, Mitgliedschaften und Probetraining.' },
+    { slug: 'sportverein', cat: 'sport',    name: 'SV Grünfeld 1921 e. V.',     text: 'Moderner Mehrspartenverein: News, Abteilungen mit Trainingszeiten, Termine, Beiträge und Sponsoren.' },
   ];
 
-  const arrow = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const grid = document.getElementById('grid');
   grid.innerHTML = examples.map((e) => `
     <a class="card" href="beispiele/${e.slug}.html" data-cat="${e.cat}" aria-label="Beispiel ansehen: ${esc(e.name)}">
       <div class="shot">
-        <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
         <iframe class="frame" src="beispiele/${e.slug}.html" loading="lazy" tabindex="-1" aria-hidden="true" title="Vorschau ${esc(e.name)}" scrolling="no"></iframe>
-        <div class="open" aria-hidden="true"><span>Seite ansehen</span></div>
       </div>
       <div class="meta">
-        <div class="tag">${esc(e.tag)}</div>
         <h2>${esc(e.name)}</h2>
         <p>${esc(e.text)}</p>
-        <ul class="features">${e.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
-        <span class="go">Live ansehen ${arrow}</span>
       </div>
     </a>`).join('');
 
   // ---------- Bausteine ----------
   // Farben der Wireframes: d = dunkel, m = mittel, l = hell, a = Akzent (färbt sich beim Hover blau)
-  const D = '#0F172A', M = '#94A3B8', L = '#CBD5E1', W = '#FFFFFF';
+  const D = '#0C1A33', M = '#94A3B8', L = '#CBD5E1', W = '#FFFFFF';
   const win = (inner) => `<svg viewBox="0 0 320 180" aria-hidden="true">
     <rect x="40" y="22" width="240" height="140" rx="8" fill="${W}" stroke="${L}"/>
     <path d="M40 30a8 8 0 0 1 8-8h224a8 8 0 0 1 8 8v8H40z" fill="#F1F5F9"/>
@@ -236,7 +187,7 @@
       <rect x="150" y="62" width="88" height="56" rx="5" fill="${W}" stroke="${L}"/>${bar(158,72,40)}${bar(158,82,56)}${bar(158,92,34)}${bar(158,102,48)}
       ${bar(52,128,120,6)}${bar(52,140,90,6)}`),
     header: win(`<rect x="40" y="38" width="240" height="124" fill="${D}"/>${bar(56,52,22,6,'#334155',2)}${bar(200,53,14,4,'#475569')}${bar(220,53,14,4,'#475569')}${bar(240,53,24,4,'#475569')}
-      ${bar(56,80,130,12,W,3)}${bar(56,98,100,12,W,3)}${bar(56,120,120,4,'#64748B')}${bar(56,128,90,4,'#64748B')}<rect class="acc" x="56" y="140" width="48" height="12" rx="6" fill="#5FA8FF"/>
+      ${bar(56,80,130,12,W,3)}${bar(56,98,100,12,W,3)}${bar(56,120,120,4,'#64748B')}${bar(56,128,90,4,'#64748B')}<rect class="acc" x="56" y="140" width="48" height="12" rx="6" fill="#6E9BEA"/>
       <circle cx="232" cy="110" r="30" fill="#1E293B"/><circle cx="232" cy="110" r="18" fill="#334155"/>`),
     footer: win(`${bar(52,48,216,6)}${bar(52,60,170,6)}<rect x="40" y="88" width="240" height="74" fill="${D}"/>
       ${bar(54,100,30,7,W,2)}${bar(54,114,50,3,'#475569')}${bar(54,121,40,3,'#475569')}
@@ -244,7 +195,7 @@
       <rect x="54" y="142" width="212" height="1" fill="#334155"/>${bar(54,149,60,3,'#475569')}<rect class="acc" x="236" y="146" width="30" height="8" rx="4" fill="#475569"/>`),
     leistungen: win(`${bar(120,48,80,7,D,2)}${bar(100,60,120,4)}
       ${[0,1,2].map(i=>`<rect x="${56+i*72}" y="76" width="64" height="74" rx="6" fill="#F8FAFC" stroke="${L}"/><rect ${i===1?'class="acc"':''} x="${64+i*72}" y="84" width="14" height="14" rx="4" fill="${i===1?D:M}"/>${bar(64+i*72,106,40,5,D,2)}${bar(64+i*72,116,48,3)}${bar(64+i*72,122,42,3)}${bar(64+i*72,128,46,3)}`).join('')}`),
-    preise: win(`${[0,1,2].map(i=>{const h=i===1; return `<rect ${h?'class="acc"':''} x="${58+i*70}" y="${h?46:54}" width="64" height="${h?106:94}" rx="6" fill="${h?D:'#F8FAFC'}" stroke="${h?'none':L}"/>${bar(66+i*70,(h?56:64),26,4,h?'#64748B':M)}${bar(66+i*70,(h?66:74),36,9,h?W:D,2)}${[0,1,2].map(k=>bar(66+i*70,(h?84:92)+k*9,44,3,h?'#334155':L)).join('')}${bar(66+i*70,(h?136:132),48,9,h?'#5FA8FF':L,4.5)}`}).join('')}`),
+    preise: win(`${[0,1,2].map(i=>{const h=i===1; return `<rect ${h?'class="acc"':''} x="${58+i*70}" y="${h?46:54}" width="64" height="${h?106:94}" rx="6" fill="${h?D:'#F8FAFC'}" stroke="${h?'none':L}"/>${bar(66+i*70,(h?56:64),26,4,h?'#64748B':M)}${bar(66+i*70,(h?66:74),36,9,h?W:D,2)}${[0,1,2].map(k=>bar(66+i*70,(h?84:92)+k*9,44,3,h?'#334155':L)).join('')}${bar(66+i*70,(h?136:132),48,9,h?'#6E9BEA':L,4.5)}`}).join('')}`),
     stimmen: win(`<text x="60" y="80" font-family="Georgia,serif" font-size="44" fill="${L}">“</text>${bar(84,56,170,7,D,2)}${bar(84,68,150,7,D,2)}${bar(84,80,110,7,D,2)}
       <circle class="acc" cx="96" cy="112" r="11" fill="${M}"/>${bar(114,106,50,5,D,2)}${bar(114,115,36,3)}
       ${[0,1,2,3,4].map(i=>`<path d="M${186+i*14} 104l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7z" fill="#F59E0B"/>`).join('')}
@@ -258,8 +209,8 @@
       <rect class="acc" x="56" y="146" width="44" height="10" rx="5" fill="${D}"/>
       <rect x="174" y="50" width="94" height="100" rx="6" fill="#F1F5F9"/><path d="M174 90h94M206 50v100" stroke="${L}" stroke-width="3"/><path d="M221 82c-7 0-12 5-12 11 0 8 12 19 12 19s12-11 12-19c0-6-5-11-12-11z" fill="#EF4444"/><circle cx="221" cy="93" r="4" fill="${W}"/>`),
     faq: win(`${bar(56,48,90,8,D,2)}${[0,1,2,3].map(i=>{const o=i===1; const y=64+i*20+(i>1?22:0); return `<rect x="56" y="${y}" width="208" height="${o?38:16}" rx="4" fill="${o?'#F8FAFC':W}" stroke="${L}"/>${bar(64,y+6,o?120:100,4,D,2)}<path d="M252 ${y+5}v6M249 ${y+8}h6" stroke="${M}" stroke-width="1.6" ${o?'transform="rotate(45 252 '+(y+8)+')"':''}/>${o?bar(64,y+18,170,3)+bar(64,y+25,140,3):''}`}).join('')}`),
-    cta: win(`${bar(52,48,216,5)}${bar(52,58,180,5)}<rect class="acc" x="52" y="74" width="216" height="62" rx="8" fill="${D}"/>${bar(66,88,110,8,W,2)}${bar(66,102,80,4,'#64748B')}<rect x="196" y="94" width="58" height="16" rx="8" fill="#5FA8FF"/>${bar(52,146,150,5)}`),
-    kennzahlen: win(`${[0,1,2,3].map(i=>`${bar(58+i*54,52,34,12,i===0?'#007BFF':D,2)}${bar(58+i*54,70,40,3)}`).join('')}
+    cta: win(`${bar(52,48,216,5)}${bar(52,58,180,5)}<rect class="acc" x="52" y="74" width="216" height="62" rx="8" fill="${D}"/>${bar(66,88,110,8,W,2)}${bar(66,102,80,4,'#64748B')}<rect x="196" y="94" width="58" height="16" rx="8" fill="#6E9BEA"/>${bar(52,146,150,5)}`),
+    kennzahlen: win(`${[0,1,2,3].map(i=>`${bar(58+i*54,52,34,12,i===0?'#0A4FC4':D,2)}${bar(58+i*54,70,40,3)}`).join('')}
       <path d="M62 110h196" stroke="${L}" stroke-width="2"/>${[0,1,2,3].map(i=>`<circle ${i<2?'class="acc"':''} cx="${68+i*62}" cy="110" r="7" fill="${i<2?D:W}" stroke="${i<2?D:L}" stroke-width="2"/>${bar(56+i*62,124,26,4,D,2)}${bar(56+i*62,132,34,3)}`).join('')}`),
   };
   const blocks = [
@@ -280,10 +231,9 @@
     <a class="bcard" href="beispiele/bausteine/${b.slug}.html">
       <span class="bart">${art[b.slug]}</span>
       <div class="bmeta">
-        <span class="count">${b.n} Varianten</span>
         <h3>${esc(b.name)}</h3>
         <p>${esc(b.text)}</p>
-        <span class="go">Varianten ansehen ${arrow}</span>
+        <span class="count">${b.n} Varianten</span>
       </div>
     </a>`).join('');
   const total = blocks.reduce((s, b) => s + b.n, 0);

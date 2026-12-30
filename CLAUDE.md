@@ -26,7 +26,10 @@ GitHub (`main`) ist der gemeinsame Stand.
 
 - Schriften, Bilder und Skripte lokal einbinden, nicht von Google, Unsplash oder CDNs laden (Datenschutz).
 - Links auf die Startseite zeigen auf `/`, nicht auf den Dateinamen.
-- Desktop, Mobil und „Bewegung reduzieren“ (`prefers-reduced-motion`) berücksichtigen. Die Startseite wechselt unter 1280 px auf das mobile Menü.
+- **Design:** ruhig und professionell, bewusst ohne typische KI-Merkmale. Also keine Farbverläufe als Deko, Leuchtkreise, Schatten-Karten, Pillen, Icons vor jedem Punkt, Großbuchstaben-Zeilen über Überschriften, Pfeile an Links oder Einblendeffekte beim Scrollen. Linksbündig, große echte Arbeitsproben, volle Farbflächen.
+- Schrift: Barlow (`assets/barlow.css`). Farben: Blau `#0A4FC4`, Text `#0C1A33` / `#33415C`, Fläche `#E2ECFB`, Linie `#C3D0E4`.
+- Der Rahmen der Baustein-Seiten wird über `assets/shell.css` gestaltet, Impressum und Datenschutz über `assets/legal.css`. Die Beispiel-Homepages behalten ihren eigenen Stil.
+- Desktop, Mobil und „Bewegung reduzieren“ (`prefers-reduced-motion`) berücksichtigen. Die Startseite wechselt unter 1080 px auf das mobile Menü.
 - Keine erfundenen Kundenstimmen oder Referenzen.
 - Fehlende Angaben nicht erfinden, sondern erfragen. Platzhalter sind mit `class="todo"` markiert.
 
