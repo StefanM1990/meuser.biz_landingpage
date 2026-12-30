@@ -301,14 +301,33 @@
   /* ---------- Vorteile */
   .vt-top { display:grid; grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr); gap:64px; align-items:center; }
   .vt-top p { font-size:16.5px; line-height:1.7; color:#334155; margin:0 0 18px; }
-  .vt-intro { align-items:start; margin-bottom:56px; }
+  .vt-intro { grid-template-columns:repeat(2, minmax(0,1fr)); align-items:start; margin-bottom:56px; }
   .vt-intro p { font-size:18px; margin:0; }
   .vt-intro p + p { margin-top:16px; }
-  .vt-punkte { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; }
-  .vt-punkte li { background:#F1F5F9; padding:38px 34px 40px; }
-  .vt-punkte h3 { display:flex; align-items:center; gap:14px; min-height:52px; margin:0 0 14px; font-size:19px; line-height:1.3; font-weight:700; color:#0F172A; }
-  .vt-punkte svg { flex-shrink:0; }
-  .vt-punkte p { margin:0; font-size:16px; line-height:1.7; color:#334155; }
+  .vt-punkte { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:20px; }
+  .vt-punkte li { position:relative; overflow:hidden; background:#fff; border-radius:16px; box-shadow:0 1px 2px rgba(15,23,42,0.06), 0 14px 32px -14px rgba(15,23,42,0.18); }
+  .vt-text { padding:32px 32px 34px; }
+  .vt-ic { display:flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:12px; background:#E8F1FF; color:#0062CC; margin-bottom:22px; }
+  .vt-punkte h3 { margin:0 0 10px; font-size:21px; line-height:1.25; font-weight:700; color:#0F172A; }
+  .vt-punkte p { margin:0; font-size:16px; line-height:1.65; color:#475569; }
+  .vt-breit { grid-column:span 2; }
+  .vt-punkte .vt-breit { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; }
+  .vt-bilder { position:relative; align-self:stretch; min-height:300px; background:#DCE7F7; }
+  .vt-bilder img { position:absolute; width:78%; height:auto; aspect-ratio:96/54; object-fit:cover; object-position:top; border-radius:8px; box-shadow:0 14px 30px -12px rgba(15,23,42,0.45); }
+  .vt-bilder img:nth-child(1) { top:9%; left:34%; }
+  .vt-bilder img:nth-child(2) { top:30%; left:20%; }
+  .vt-bilder img:nth-child(3) { top:52%; left:7%; }
+  .vt-punkte .vt-hoch { grid-row:span 2; display:flex; flex-direction:column; background:#0B1222; }
+  .vt-hoch h3, .vt-blau h3 { color:#fff; }
+  .vt-hoch p { color:#CBD5E1; }
+  .vt-hoch .vt-ic { background:#1B2A47; color:#8FC1FF; }
+  .vt-handy { flex:1; position:relative; min-height:300px; }
+  .vt-handy img { position:absolute; top:0; left:50%; transform:translateX(-50%); width:62%; max-width:270px; height:auto; border:7px solid #26344F; border-radius:30px; }
+  .vt-punkte .vt-blau { background:#0062CC; grid-template-columns:minmax(0,1fr) auto; }
+  .vt-blau p { color:#fff; max-width:480px; }
+  .vt-blau .vt-ic { background:#fff; }
+  .vt-blau a { margin-right:36px; background:#fff; color:#0062CC; font-size:16px; font-weight:700; padding:16px 26px; border-radius:10px; white-space:nowrap; }
+  .vt-blau a:hover { background:#0F172A; color:#fff; }
   .vt-fair { align-items:start; }
   .vt-fair p { color:#CBD5E1; }
   .vt-fair a { display:inline-block; margin-top:12px; background:#007BFF; color:#fff; font-size:15px; font-weight:700; padding:15px 26px; border-radius:10px; text-decoration:none; }
@@ -321,8 +340,9 @@
   .fuss-staedte { display:grid; grid-template-columns:repeat(2, max-content); gap:0 24px; font-size:14px; line-height:2; color:#fff; }
   .fuss-staedte a { color:#94A3BB; }
   .fuss-staedte a:hover { color:#fff; }
-  @media (max-width:1100px) { .vt-top { grid-template-columns:1fr; gap:40px; } .vt-intro { gap:22px; } .vt-punkte { grid-template-columns:repeat(2, minmax(0,1fr)); } }
-  @media (max-width:640px) { .vt-intro { margin-bottom:36px; } .vt-punkte { grid-template-columns:1fr; } .vt-punkte li { padding:28px 24px 30px; } .vt-punkte h3 { min-height:0; } }
+  @media (max-width:1100px) { .vt-top { grid-template-columns:1fr; gap:40px; } .vt-intro { grid-template-columns:minmax(0,1fr); gap:22px; } .vt-punkte { grid-template-columns:repeat(2, minmax(0,1fr)); } }
+  @media (min-width:641px) and (max-width:1100px) { .vt-punkte li:nth-child(5) { grid-column:span 2; } }
+  @media (max-width:640px) { .vt-intro { margin-bottom:36px; } .vt-punkte { grid-template-columns:minmax(0,1fr); gap:16px; } .vt-punkte .vt-breit, .vt-punkte .vt-blau { grid-column:auto; grid-template-columns:minmax(0,1fr); } .vt-punkte .vt-hoch { grid-row:auto; } .vt-text { padding:26px 24px 28px; } .vt-bilder { min-height:250px; } .vt-blau a { justify-self:start; margin:0 24px 28px; } }
 
   .faq-item { border-bottom:1px solid #E2E8F0; }
   .faq-item summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:22px 0; font-size:17px; font-weight:700; color:#0F172A; }
@@ -418,7 +438,7 @@
   </section>
 
   <!-- VORTEILE -->
-  <section id="vorteile" style="background:#fff; padding:110px 5%;">
+  <section id="vorteile" style="background:#EEF2F8; padding:110px 5%;">
     <div style="max-width:1400px; margin:0 auto;">
       <div class="vt-top vt-intro">
         <h2 style="font-size:clamp(28px,4vw,46px); line-height:1.1; font-weight:800; margin:0; letter-spacing:-1px;">Was ist eine KI-Website, und&nbsp;was bringt sie Ihnen?</h2>
@@ -428,29 +448,50 @@
         </div>
       </div>
       <ul class="vt-punkte">
-        <li>
-          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"></rect><path d="M3 9h18M9 9v9"></path></svg>Individuell statt Baukasten</h3>
-          <p>Wir entwickeln Aufbau und Design eigens für Ihr Unternehmen. Ihre Website folgt keiner fertigen Vorlage, sondern Ihrer Marke und den Wünschen Ihrer Kunden.</p>
+        <li class="vt-breit">
+          <div class="vt-text">
+            <span class="vt-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"></rect><path d="M3 9h18M9 9v9"></path></svg></span>
+            <h3>Individuell statt Baukasten</h3>
+            <p>Wir entwickeln Aufbau und Design eigens für Ihr Unternehmen. Ihre Website folgt keiner fertigen Vorlage, sondern Ihrer Marke und den Wünschen Ihrer Kunden.</p>
+          </div>
+          <div class="vt-bilder" aria-hidden="true"><img src="./assets/img/arbeiten/schreinerei.jpg" alt="" loading="lazy" width="960" height="600"><img src="./assets/img/arbeiten/restaurant.jpg" alt="" loading="lazy" width="960" height="600"><img src="./assets/img/arbeiten/immobilien.jpg" alt="" loading="lazy" width="960" height="600"></div>
+        </li>
+        <li class="vt-hoch">
+          <div class="vt-text">
+            <span class="vt-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"></rect><path d="M11 18.5h2"></path></svg></span>
+            <h3>Stark auf dem Smartphone und bei Google</h3>
+            <p>Jede Seite ist für kleine Bildschirme optimiert und lädt schnell. Saubere Technik und klare Inhalte helfen Suchmaschinen, Ihr Angebot richtig einzuordnen.</p>
+          </div>
+          <div class="vt-handy" aria-hidden="true"><img src="./assets/img/arbeiten/mobil/zahnarzt.jpg" alt="" loading="lazy" width="520" height="1125"></div>
         </li>
         <li>
-          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg>Texte und Bilder mit KI</h3>
-          <p>Sie haben noch keine Inhalte? Wir erstellen Texte und Bilder mit KI, stimmen sie auf Ihr Unternehmen ab und prüfen alles, bevor es online geht.</p>
+          <div class="vt-text">
+            <span class="vt-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg></span>
+            <h3>Texte und Bilder mit KI</h3>
+            <p>Sie haben noch keine Inhalte? Wir erstellen Texte und Bilder mit KI, stimmen sie auf Ihr Unternehmen ab und prüfen alles, bevor es online geht.</p>
+          </div>
         </li>
         <li>
-          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"></rect><path d="M11 18.5h2"></path></svg>Stark auf dem Smartphone und bei Google</h3>
-          <p>Jede Seite ist für kleine Bildschirme optimiert und lädt schnell. Saubere Technik und klare Inhalte helfen Suchmaschinen, Ihr Angebot richtig einzuordnen.</p>
+          <div class="vt-text">
+            <span class="vt-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.6-3.3 7.7-8 9-4.7-1.3-8-4.4-8-9V6Z"></path><path d="m9 12 2.2 2.2 4.3-4.3"></path></svg></span>
+            <h3>Datenschutz von Anfang an</h3>
+            <p>Wir planen die Anforderungen der DSGVO von Beginn an ein: mit verschlüsselter Übertragung, lokal eingebundenen Schriften und so wenig externen Diensten wie möglich.</p>
+          </div>
         </li>
         <li>
-          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.6-3.3 7.7-8 9-4.7-1.3-8-4.4-8-9V6Z"></path><path d="m9 12 2.2 2.2 4.3-4.3"></path></svg>Datenschutz von Anfang an</h3>
-          <p>Wir planen die Anforderungen der DSGVO von Beginn an ein: mit verschlüsselter Übertragung, lokal eingebundenen Schriften und so wenig externen Diensten wie möglich.</p>
+          <div class="vt-text">
+            <span class="vt-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"></path><circle cx="7.5" cy="7.5" r="1.3"></circle></svg></span>
+            <h3>Festpreis ohne Überraschungen</h3>
+            <p>Sie erhalten ein Angebot mit klar beschriebenen Leistungen und einem verbindlichen Preis. So kennen Sie die Kosten, bevor das Projekt beginnt.</p>
+          </div>
         </li>
-        <li>
-          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"></path><circle cx="7.5" cy="7.5" r="1.3"></circle></svg>Festpreis ohne Überraschungen</h3>
-          <p>Sie erhalten ein Angebot mit klar beschriebenen Leistungen und einem verbindlichen Preis. So kennen Sie die Kosten, bevor das Projekt beginnt.</p>
-        </li>
-        <li>
-          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.4"></circle><path d="M5 20c0-3.6 3.1-6.2 7-6.2s7 2.6 7 6.2"></path></svg>Persönliche Beratung</h3>
-          <p>Am Anfang steht ein Gespräch über Ihre Ziele. Wir begleiten Sie von der ersten Idee bis zur Veröffentlichung, auf Wunsch auch bei Ihnen vor Ort.</p>
+        <li class="vt-breit vt-blau">
+          <div class="vt-text">
+            <span class="vt-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.4"></circle><path d="M5 20c0-3.6 3.1-6.2 7-6.2s7 2.6 7 6.2"></path></svg></span>
+            <h3>Persönliche Beratung</h3>
+            <p>Am Anfang steht ein Gespräch über Ihre Ziele. Wir begleiten Sie von der ersten Idee bis zur Veröffentlichung, auf Wunsch auch bei Ihnen vor Ort.</p>
+          </div>
+          <a href="#kontakt">Erstgespräch vereinbaren</a>
         </li>
       </ul>
     </div>
