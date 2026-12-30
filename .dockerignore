@@ -10,3 +10,6 @@ uploads
 screenshots
 postal-proxy
 beispiele/bausteine/_vorlage.html
+.gitattributes
+CLAUDE.md
+**/.DS_Store

@@ -1,0 +1,15 @@
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Lokale Einstellungen und Zugangsdaten
+.claude/settings.local.json
+.claude/worktrees/
+.env
+.env.*
+!.env.example
+
+# Abhängigkeiten und Protokolle
+node_modules/
+*.log
