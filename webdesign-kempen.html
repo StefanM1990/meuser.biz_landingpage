@@ -300,6 +300,13 @@
   /* ---------- Vorteile */
   .vt-top { display:grid; grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr); gap:64px; align-items:center; }
   .vt-top p { font-size:16.5px; line-height:1.7; color:#334155; margin:0 0 18px; }
+  .vt-intro { align-items:start; margin-bottom:56px; }
+  .vt-intro p { font-size:18px; margin:0; }
+  .vt-punkte { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; }
+  .vt-punkte li { background:#F1F5F9; padding:38px 34px 40px; }
+  .vt-punkte h3 { display:flex; align-items:center; gap:14px; min-height:52px; margin:0 0 14px; font-size:19px; line-height:1.3; font-weight:700; color:#0F172A; }
+  .vt-punkte svg { flex-shrink:0; }
+  .vt-punkte p { margin:0; font-size:16px; line-height:1.7; color:#334155; }
   .vt-fair { align-items:start; }
   .vt-fair p { color:#CBD5E1; }
   .vt-fair a { display:inline-block; margin-top:12px; background:#007BFF; color:#fff; font-size:15px; font-weight:700; padding:15px 26px; border-radius:10px; text-decoration:none; }
@@ -312,18 +319,8 @@
   .fuss-staedte { display:grid; grid-template-columns:repeat(2, max-content); gap:0 24px; font-size:14px; line-height:2; color:#fff; }
   .fuss-staedte a { color:#94A3BB; }
   .fuss-staedte a:hover { color:#fff; }
-  .vt-team { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); background:#0B1222; border-radius:16px; overflow:hidden; box-shadow:0 24px 50px -20px rgba(15,23,42,0.35); }
-  .vt-team > div { padding:34px 30px; }
-  .vt-team > div + div { background:#007BFF; }
-  .vt-team h3 { margin:0 0 20px; font-size:20px; font-weight:800; color:#fff; }
-  .vt-team ul { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px; }
-  .vt-team li { font-size:15px; line-height:1.5; color:#CBD5E1; }
-  .vt-team > div + div li { color:#fff; font-weight:500; }
-  .vt-win { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:64px; margin-top:64px; padding-top:44px; border-top:1px solid #E2E8F0; }
-  .vt-win h3 { margin:0 0 10px; font-size:20px; font-weight:800; color:#0F172A; }
-  .vt-win p { margin:0; font-size:16px; line-height:1.7; color:#475569; }
-  @media (max-width:1100px) { .vt-top { grid-template-columns:1fr; gap:40px; } }
-  @media (max-width:640px) { .vt-team, .vt-win { grid-template-columns:1fr; } .vt-win { gap:32px; margin-top:44px; padding-top:36px; } .vt-team > div { padding:28px 24px; } }
+  @media (max-width:1100px) { .vt-top { grid-template-columns:1fr; gap:40px; } .vt-intro { gap:22px; } .vt-punkte { grid-template-columns:repeat(2, minmax(0,1fr)); } }
+  @media (max-width:640px) { .vt-intro { margin-bottom:36px; } .vt-punkte { grid-template-columns:1fr; } .vt-punkte li { padding:28px 24px 30px; } .vt-punkte h3 { min-height:0; } }
 
   .faq-item { border-bottom:1px solid #E2E8F0; }
   .faq-item summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:22px 0; font-size:17px; font-weight:700; color:#0F172A; }
@@ -419,30 +416,38 @@
   </section>
 
   <!-- VORTEILE -->
-  <section id="vorteile" style="background:#F8FAFC; padding:110px 5%; border-bottom:1px solid #E2E8F0;">
+  <section id="vorteile" style="background:#fff; padding:110px 5%;">
     <div style="max-width:1400px; margin:0 auto;">
-      <div class="vt-top">
-        <div data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.7s ease, transform 0.7s ease;">
-          <div style="color:#007BFF; font-weight:700; font-size:13px; letter-spacing:2px; margin-bottom:14px;">WARUM MEUSER.BIZ</div>
-          <h2 style="font-size:clamp(28px,4vw,46px); line-height:1.1; font-weight:800; margin:0 0 24px; letter-spacing:-1px;">Ein Auftritt, der Ihrem Unternehmen gerecht wird.</h2>
-          <p><!--s:vorteil-->Wer in Kempen einkaufen, essen gehen oder einen Termin buchen möchte, schaut vorher oft aufs Smartphone. Ihre Website sollte dann sofort zeigen, was Sie anbieten, wann Sie geöffnet haben und wie man Sie erreicht.<!--/s--></p>
-          <p style="margin:0;">Deshalb beginnt jedes Projekt mit Ihren Zielen. Erst wenn klar ist, wen Sie erreichen möchten und was Besucher auf Ihrer Seite tun sollen, gestalten wir Aufbau, Design und Inhalte.</p>
-        </div>
-        <div class="vt-team" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.7s ease, transform 0.7s ease;">
-          <div>
-            <h3>Das übernehmen wir</h3>
-            <ul><li>Beratung und Konzept</li><li>Design passend zu Ihrer Marke</li><li>Technische Umsetzung</li><li>Livegang und Betreuung</li></ul>
-          </div>
-          <div>
-            <h3>Das bekommen Sie</h3>
-            <ul><li>Optimale Darstellung auf jedem Gerät</li><li>Schnelle Ladezeiten</li><li>SEO-Grundlagen für Google</li><li>Einen festen Preis vor Projektstart</li></ul>
-          </div>
-        </div>
+      <div class="vt-top vt-intro">
+        <h2 style="font-size:clamp(28px,4vw,46px); line-height:1.1; font-weight:800; margin:0; letter-spacing:-1px;">Was Ihre neue Website auszeichnet</h2>
+        <p><!--s:vorteil-->Wer in Kempen einkaufen, essen gehen oder einen Termin buchen möchte, schaut vorher oft aufs Smartphone. Ihre Website sollte dann sofort zeigen, was Sie anbieten, wann Sie geöffnet haben und wie man Sie erreicht.<!--/s--></p>
       </div>
-      <div class="vt-win" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.7s ease, transform 0.7s ease;">
-        <div><h3>Früh ein Ergebnis sehen</h3><p>Sie erhalten zeitnah eine konkrete Vorschau statt langer Präsentationen. So können Sie Ihre Wünsche einbringen, solange Änderungen noch einfach sind.</p></div>
-        <div><h3>Kurze Wege</h3><p>Sie sprechen direkt mit der Person, die Ihr Projekt betreut. Fragen klären wir ohne Umwege, und Entscheidungen bleiben bei Ihnen.</p></div>
-      </div>
+      <ul class="vt-punkte">
+        <li>
+          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"></rect><path d="M3 9h18M9 9v9"></path></svg>Individuell statt Baukasten</h3>
+          <p>Wir entwickeln Aufbau und Design eigens für Ihr Unternehmen. Ihre Website folgt keiner fertigen Vorlage, sondern Ihrer Marke und den Wünschen Ihrer Kunden.</p>
+        </li>
+        <li>
+          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg>Texte und Bilder aus einer Hand</h3>
+          <p>Sie haben noch keine Inhalte? Wir formulieren passende Texte und kümmern uns um Bilder, die Ihr Angebot verständlich und ansprechend zeigen.</p>
+        </li>
+        <li>
+          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"></rect><path d="M11 18.5h2"></path></svg>Stark auf dem Smartphone und bei Google</h3>
+          <p>Jede Seite ist für kleine Bildschirme optimiert und lädt schnell. Saubere Technik und klare Inhalte helfen Suchmaschinen, Ihr Angebot richtig einzuordnen.</p>
+        </li>
+        <li>
+          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.6-3.3 7.7-8 9-4.7-1.3-8-4.4-8-9V6Z"></path><path d="m9 12 2.2 2.2 4.3-4.3"></path></svg>Datenschutz von Anfang an</h3>
+          <p>Wir planen die Anforderungen der DSGVO von Beginn an ein: mit verschlüsselter Übertragung, lokal eingebundenen Schriften und so wenig externen Diensten wie möglich.</p>
+        </li>
+        <li>
+          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"></path><circle cx="7.5" cy="7.5" r="1.3"></circle></svg>Festpreis ohne Überraschungen</h3>
+          <p>Sie erhalten ein Angebot mit klar beschriebenen Leistungen und einem verbindlichen Preis. So kennen Sie die Kosten, bevor das Projekt beginnt.</p>
+        </li>
+        <li>
+          <h3><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#007BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.4"></circle><path d="M5 20c0-3.6 3.1-6.2 7-6.2s7 2.6 7 6.2"></path></svg>Persönliche Beratung</h3>
+          <p>Am Anfang steht ein Gespräch über Ihre Ziele. Wir begleiten Sie von der ersten Idee bis zur Veröffentlichung, auf Wunsch auch bei Ihnen vor Ort.</p>
+        </li>
+      </ul>
     </div>
   </section>
 
