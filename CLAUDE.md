@@ -18,6 +18,7 @@ GitHub (`main`) ist der gemeinsame Stand.
 - `Meuster Landing Page.dc.html` – Startseite: Inhalt, Styles und Logik in einer Datei. Vorlage in `<x-dc>` mit `{{ … }}` und `<sc-if>`, Logik im Skript `data-dc-script` (`class Component extends DCLogic`).
 - `support.js` – generierte Laufzeit für die Startseite, nicht von Hand ändern. React liegt in `assets/vendor/`.
 - `beispiele.html` – Übersicht der Beispiele; `beispiele/*.html` – 10 fiktive Beispiel-Homepages; `beispiele/bausteine/` – Baustein-Seiten je Kategorie (`_vorlage.html` ist die Vorlage und wird nicht ausgeliefert).
+- `webdesign-<stadt>.html` – Stadtseiten, erzeugt aus der Startseite mit `python staedte/erstellen.py` (Mac: `python3`). Nicht von Hand ändern. Stadttexte stehen in `staedte/erstellen.py`, austauschbare Stellen der Startseite sind mit `<!--s:name-->…<!--/s-->` markiert. **Nach jeder Änderung an der Startseite das Skript ausführen**, es schreibt auch `sitemap.xml`.
 - `impressum.html`, `datenschutz.html` – Styles in `assets/legal.css`.
 - `postal-proxy/` – eigener kleiner Node-Dienst für das Kontaktformular, siehe `postal-proxy/README.md`.
 - `github.md` – veralteter Sync-Vermerk, nicht als Quelle verwenden.
@@ -27,6 +28,8 @@ GitHub (`main`) ist der gemeinsame Stand.
 - Schriften, Bilder und Skripte lokal einbinden, nicht von Google, Unsplash oder CDNs laden (Datenschutz).
 - Links auf die Startseite zeigen auf `/`, nicht auf den Dateinamen.
 - Desktop, Mobil und „Bewegung reduzieren“ (`prefers-reduced-motion`) berücksichtigen. Die Startseite wechselt unter 1280 px auf das mobile Menü.
+- Auf der Website nicht erwähnen, wie die Seiten technisch erstellt werden (Werkzeuge). Texte sachlich und professionell halten.
+- Stadtseiten: je Stadt eigene Texte statt nur ausgetauschter Namen (Google wertet Kopien ab). Der Standort ist Tönisvorst, keine Büros in anderen Städten behaupten.
 - Keine erfundenen Kundenstimmen oder Referenzen.
 - Fehlende Angaben nicht erfinden, sondern erfragen. Platzhalter sind mit `class="todo"` markiert.
 
